@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/vista"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Vista de la cámara"
+            app:scaleType="fillCenter" />
+
+        <pe.utp.asistente.OverlayView
+            android:id="@+id/overlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/estado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite"
+        android:minLines="3"
+        android:padding="12dp"
+        android:text="Iniciando…"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/bVer"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="¿Qué hay?"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+
+        <Button
+            android:id="@+id/bAuto"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="Modo automático"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/bHablar"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="Hablar"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+
+        <Button
+            android:id="@+id/bAyuda"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="Ayuda"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+    </LinearLayout>
+</LinearLayout>
